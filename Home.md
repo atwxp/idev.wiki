@@ -39,7 +39,7 @@
 
 （建议使用第二个链接，方便从浏览器地址栏中看到本机 `IP` 从而配置手机代理）
 
-### 1.2、配置手机代理
+### 1.2 配置手机代理
 
 ![](https://github.com/atwxp/idev/blob/master/images/mobile.png)
 
@@ -124,16 +124,16 @@
         ![](https://github.com/atwxp/idev/blob/master/images/script.png)
 
 
-        (function (data) {
-            var str = data.toString();
-            return str;
-        })
+            (function (data) {
+                var str = data.toString();
+                return str;
+            })
 
 - 本地文件
 
     ![](https://github.com/atwxp/idev/blob/master/images/file.png)
 
-这个也很好理解，比如有时候替换线上 `json` 到本地 `json`
+    这个也很好理解，比如有时候替换线上 `json` 到本地 `json`
 
 #### 1.3.3 TextWizard
 
